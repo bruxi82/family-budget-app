@@ -1,0 +1,91 @@
+/* გვერდის რბილი გამოჩენის ანიმაცია */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* --- სრულიად ახალი, მკვეთრი 3D ბარათები --- */
+.premium-card {
+    background: rgba(24, 24, 27, 0.85) !important; /* უფრო მკაფიო მუქი ფონი */
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    /* მკაფიო, გამოკვეთილი საზღვარი, რომ ბარათი არ დაიკარგოს ფონზე */
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.15) !important; /* ზედა განათება */
+    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.7);
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* შემოსავლების ბარათი - მუდმივი ნაზი მწვანე Glow */
+.premium-card:nth-child(2) {
+    border-left: 3px solid #10b981 !important;
+    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.7), 0 0 20px -5px rgba(16, 185, 129, 0.1);
+}
+.premium-card:nth-child(2):hover {
+    transform: translateY(-6px) scale(1.01);
+    border-color: rgba(16, 185, 129, 0.4) !important;
+    box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.8), 0 0 30px 2px rgba(16, 185, 129, 0.25);
+}
+
+/* ხარჯების ბარათი - მუდმივი ნაზი წითელი Glow */
+.premium-card:nth-child(3) {
+    border-left: 3px solid #f43f5e !important;
+    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.7), 0 0 20px -5px rgba(244, 63, 94, 0.1);
+}
+.premium-card:nth-child(3):hover {
+    transform: translateY(-6px) scale(1.01);
+    border-color: rgba(244, 63, 94, 0.4) !important;
+    box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.8), 0 0 30px 2px rgba(244, 63, 94, 0.25);
+}
+
+/* მიმდინარე ბალანსის (მთავარი ბარათის) განსაკუთრებული 3D ეფექტი */
+.balance-card {
+    background: linear-gradient(180deg, rgba(30, 30, 38, 0.9) 0%, rgba(20, 20, 28, 0.95) 100%) !important;
+    border: 1px solid rgba(99, 102, 241, 0.3) !important;
+    border-top: 1px solid rgba(99, 102, 241, 0.5) !important;
+    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.7), 0 0 25px -5px rgba(99, 102, 241, 0.15);
+}
+.balance-card:hover {
+    transform: translateY(-6px) scale(1.01);
+    border-color: rgba(99, 102, 241, 0.6) !important;
+    box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.8), 0 0 35px 4px rgba(99, 102, 241, 0.35);
+}
+
+/* ფორმების ბლოკები და დიაგრამის კონტეინერი (მკაფიო გამოყოფა) */
+.grid > div.bg-zinc-900 {
+    background: #141416 !important; /* ოდნავ უფრო ღია ვიდრე ზოგადი ფონი */
+    border: 1px solid rgba(255, 255, 255, 0.06) !important;
+    box-shadow: 0 15px 35px -5px rgba(0, 0, 0, 0.6);
+}
+.grid > div.bg-zinc-900:hover {
+    border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* ცხრილის სექცია */
+.bg-zinc-900.rounded-2xl.border {
+    background: #141416 !important;
+    border: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+
+/* ცხრილის რიგების ინტერაქცია */
+.table-row-effect {
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.table-row-effect:hover {
+    background: rgba(255, 255, 255, 0.02) !important;
+    transform: translateX(6px);
+}
+
+/* Input-ების ვიზუალიზაცია */
+input, select {
+    background-color: #09090b !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+input:focus, select:focus {
+    border-color: #10b981 !important;
+    box-shadow: 0 0 15px rgba(16, 185, 129, 0.15);
+}
